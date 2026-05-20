@@ -1,0 +1,23 @@
+Pemrograman adalah proses menulis, menguji, dan memelihara kode program komputer.
+Program komputer ditulis menggunakan bahasa pemrograman seperti Python, C, Java, dan lain-lain.
+Python adalah bahasa pemrograman yang populer dan mudah dipelajari oleh pemula.
+Belajar pemrograman membutuhkan latihan dan kesabaran yang konsisten setiap hari.
+Dengan belajar pemrograman, kita bisa membuat aplikasi, website, dan program otomatis.
+
+Struktur data adalah cara mengorganisasi data dalam program komputer secara efisien.
+Array, linked list, stack, dan queue adalah contoh struktur data yang sering digunakan.
+Algoritma sorting seperti bubble sort dan quicksort digunakan untuk mengurutkan data.
+Pemrograman berbasis objek atau OOP membantu programmer menulis kode yang lebih terstruktur.
+Kode program yang baik harus mudah dibaca, dipelihara, dan dikembangkan lebih lanjut.
+
+Bahasa C adalah bahasa pemrograman tingkat rendah yang sangat efisien dan cepat.
+Banyak sistem operasi dan program sistem ditulis menggunakan bahasa C.
+Pointer dalam bahasa C memungkinkan programmer mengakses memori secara langsung.
+Manajemen memori dinamis menggunakan malloc dan free adalah fitur penting dalam C.
+Pemrograman C membutuhkan pemahaman mendalam tentang arsitektur komputer dan memori.
+
+Belajar pemrograman bisa dimulai dari mana saja dengan banyak sumber belajar online.
+Video tutorial, buku pemrograman, dan latihan soal sangat membantu dalam belajar.
+Komunitas programmer seperti Stack Overflow membantu menjawab pertanyaan seputar kode.
+Proyek nyata adalah cara terbaik untuk mengasah kemampuan pemrograman secara praktis.
+Teruslah belajar dan berlatih karena pemrograman adalah keterampilan yang terus berkembang.

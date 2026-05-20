@@ -1,0 +1,47 @@
+[
+  {
+    "nama": "Rina Andriani",
+    "nim": "2310001",
+    "nilai_tugas": 80.0,
+    "nilai_uts": 85.0,
+    "nilai_uas": 90.0,
+    "nilai_akhir": 85.5,
+    "mutu": "A"
+  },
+  {
+    "nama": "Doni Kurniawan",
+    "nim": "2310002",
+    "nilai_tugas": 60.0,
+    "nilai_uts": 55.0,
+    "nilai_uas": 70.0,
+    "nilai_akhir": 62.5,
+    "mutu": "C"
+  },
+  {
+    "nama": "Siti Rahayu",
+    "nim": "2310003",
+    "nilai_tugas": 75.0,
+    "nilai_uts": 70.0,
+    "nilai_uas": 80.0,
+    "nilai_akhir": 75.5,
+    "mutu": "B"
+  },
+  {
+    "nama": "Budi Santoso",
+    "nim": "2310004",
+    "nilai_tugas": 90.0,
+    "nilai_uts": 88.0,
+    "nilai_uas": 92.0,
+    "nilai_akhir": 90.2,
+    "mutu": "A"
+  },
+  {
+    "nama": "Dewi Lestari",
+    "nim": "2310005",
+    "nilai_tugas": 50.0,
+    "nilai_uts": 45.0,
+    "nilai_uas": 60.0,
+    "nilai_akhir": 52.5,
+    "mutu": "D"
+  }
+]
