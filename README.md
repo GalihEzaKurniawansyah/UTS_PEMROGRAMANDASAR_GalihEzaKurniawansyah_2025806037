@@ -5,7 +5,7 @@
 - NIM: [2025806037]
 - Kelas: [Teknologi Informasi 2]
 - Dosen: [Rintis Mardika Sunarto]
-- Repository: [link GitHub repo]
+- Repository: [https://github.com/GalihEzaKurniawansyah/UTS_PEMROGRAMANDASAR_GalihEzaKurniawansyah_2025806037.git]
 
 ---
 
